@@ -51,8 +51,6 @@ System.out.println(cube);
 System.out.println("Re-scrambled ? = " + ((Cube3) cube.getCube()).solved((Cube3) cube2.getCube())) ;
 // checks if the rescrambled cube is the same as the first scramble
 
-
-
 ```
 
 ![Example](https://cdn.discordapp.com/attachments/850164310612377640/858709373131161628/unknown.png)
