@@ -1,16 +1,36 @@
-<div class="tenor-gif-embed" data-postid="13774600" data-share-method="host" data-width="100%" data-aspect-ratio="2.3529411764705883"><a href="https://tenor.com/view/star-wars-hello-there-gif-13774600">Star Wars Hello There GIF</a> from <a href="https://tenor.com/search/starwars-gifs">Starwars GIFs</a></div><script type="text/javascript" async src="https://tenor.com/embed.js"></script>
 
 # 🔠 Contents  
-* [What is Cubot](#What is Cubot)  
-* [Updates](#Updates)
+* [What is Cubot](#What-is-Cubot)  
+* [Why would I want it? ](#Why-would-I-want-it?)
 * [Installation](#Installation) 
 * [Usage](#Usage)
 
+<a><img src="https://cdn.discordapp.com/attachments/812010624301269012/846043080104607744/output-onlinepngtools.png" align="left" height = "40" vspace="6"></a>
 
+# What is Cubot? 
+There are many Rubik's Cube-related graphic projects and solvers which implement various algorithms for solving the cube. <br> 
+**But** programmers might not want something just for visualizing the cube, they might want a data-structure type of solution for them to use in their own projects without having to make their own files. Perhaps they want to only make a 3D cube with the help of a library. Cubot is a library meant for this very purpose. 
 
+# 🤔 Why would I want it?
 #### With Cubot, you can 
 * **Virtually** construct a Cube ( 2x2/3x3 ), 
 * _Quickly_ execute moves and perform algorithms seamlessly, 
 * Manipulate the Cube using simple java, 
 * Get the solution for the cube
 * Use a cube in your own projects 
+* and so much more, with the help of the methods it provides 
+
+Now speed is relative, as we all know. But Cubot can scramble the Cube, print, solve the Cube, print, bring the cube back into the scrambled state and print again, in around 1.5 to 2 seconds.
+
+![Example](https://cdn.discordapp.com/attachments/850164310612377640/858709373131161628/unknown.png)
+
+# How does it work? 
+_**Cubot**_ is the top-most class in the hierarchy of the library, and it has-a Cubot3 and Cubot2
+
+The cube object is made in the _**Cube class**_ and the non-cubearray-changing methods also reside there. <br> 
+For the moves, it makes use of different algorithms and re-uses simpler moves for bigger slice moves. All this happens in the _**Moves class**_. <br> 
+The _**Checker class**_ handles the solving of the cube and has helper methods. <br> 
+
+
+***
+### Continue reading to see Cubot in action, throughout the Cubot Wiki
