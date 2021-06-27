@@ -31,6 +31,3 @@ The cube object is made in the _**Cube class**_ and the non-cubearray-changing m
 For the moves, it makes use of different algorithms and re-uses simpler moves for bigger slice moves. All this happens in the _**Moves class**_. <br> 
 The _**Checker class**_ handles the solving of the cube and has helper methods. <br> 
 
-
-***
-### Continue reading to see Cubot in action, throughout the Cubot Wiki
