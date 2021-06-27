@@ -1,12 +1,7 @@
 
+<a><img src="https://cdn.discordapp.com/attachments/812010624301269012/846043080104607744/output-onlinepngtools.png" align="left" height = "40" vspace="6"></a>
 
-<p align="center">
-  <img width="200" src="https://cdn.discordapp.com/attachments/812010624301269012/846043080104607744/output-onlinepngtools.png" alt="cubot">
-</p>
-<hr> 
-
-
-#### Example Code 
+# Initialization 
 
 ```java
 String[] temp = {"RRRRRRRRR", "GGGGGGGGG", "OOOOOOOOO", "BBBBBBBBB", "WWWWWWWWW", "YYYYYYYYY"}; 
