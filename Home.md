@@ -23,32 +23,36 @@ There are many Rubik's Cube-related graphic projects and solvers which implement
 Now speed is relative, as we all know. But Cubot can scramble the Cube, print, solve the Cube, print, bring the cube back into the scrambled state and print again, in around 1.5 to 2 seconds.
 
 ```java
-`Cubot cube = new Cubot();
-        // "U2 F2 D2 U R' D2 B2 U L2 B' D' U2 F L F U' B' R' F' U F' U B L' D2 B R' B F2 R'" --> Offical WCA Scramble
+Cubot cube = new Cubot();
+// "U2 F2 D2 U R' D2 B2 U L2 B' D' U2 F L F U' B' R' F' U F' U B L' D2 B R' B F2 R'" --> Offical WCA Scramble
 
-        cube.stringalg("U2 F2 D2 U R' D2 B2 U L2 B' D' U2 F L F U' B' R' F' U F' U B L' D2 B R' B F2 R'") ;
-        // scrambles
+cube.stringalg("U2 F2 D2 U R' D2 B2 U L2 B' D' U2 F L F U' B' R' F' U F' U B L' D2 B R' B F2 R'") ;
+// scrambles
 
-        Cubot cube2 = new Cubot(cube.cubeToArr()) ;
-        System.out.println(cube);
-        // prints output
 
-        String s  = cube.solve() ;
-        // solves
+Cubot cube2 = new Cubot(cube.cubeToArr()) ;
+System.out.println(cube);
+// prints output
 
-        System.out.println(cube);
-        // prints ouput
+String s  = cube.solve() ;
+// solves
 
-        System.out.println();
+System.out.println(cube);
+// prints ouput
 
-        cube.reversealg(s, true) ;
-        // rescrambles with the solve again
+System.out.println();
 
-        System.out.println(cube);
-        // prints output
+cube.reversealg(s, true) ;
+// rescrambles with the solve again
 
-        System.out.println("Re-scrambled ? = " + ((Cube3) cube.getCube()).solved((Cube3) cube2.getCube())) ;
-        // checks if the rescrambled cube is the same as the first scramble`
+System.out.println(cube);
+// prints output
+
+System.out.println("Re-scrambled ? = " + ((Cube3) cube.getCube()).solved((Cube3) cube2.getCube())) ;
+// checks if the rescrambled cube is the same as the first scramble
+
+
+
 ```
 
 ![Example](https://cdn.discordapp.com/attachments/850164310612377640/858709373131161628/unknown.png)
