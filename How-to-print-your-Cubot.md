@@ -15,7 +15,7 @@ System.out.println(cube2x2) ;
 ***
 
 # indexedString() 
-### --> Prints out the cube with indexes and colors on each face of the cube pieces  ( along with [indexes](https://eli.thegreenplace.net/images/2015/row-major-3D.png) 
+### --> Prints out the cube with indexes and colors on each face of the cube pieces  ( along with [indexes](https://eli.thegreenplace.net/images/2015/row-major-3D.png) ) 
  
 ```java
 System.out.println(cube3x3.indexedString()) ; 
