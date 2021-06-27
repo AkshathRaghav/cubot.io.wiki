@@ -21,7 +21,7 @@ System.out.println(cube.solve());
 ***
 
 # isSolved() 
-#### tells you if its solved 
+#### --> tells you if its solved 
 
 ```java
 Cubot cube = new Cubot();
