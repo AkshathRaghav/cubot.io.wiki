@@ -1,5 +1,6 @@
 # stringalg(String s)
-### --> Executes the moves given as `s`
+### --> Executes the moves given as `s`. 
+_Make sure that the input is separated by spaces, otherwise, Cubot will not execute the moves._
 
 ```java
 Cubot cube = new Cubot() ; 
@@ -19,7 +20,7 @@ System.out.println("Cube state == Solved ? --> " + cube1.isSolved());
 
 # reverseAlg(String s, boolean check)
 ###  --> reverses all the moves done ( s represents the moves executed ) if  `check`  is true, returns reversed String otherwise
-
+_Make sure that the input is separated by spaces, otherwise, Cubot will not execute the moves._
 ```java
 Cubot cube = new Cubot();
 
