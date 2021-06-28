@@ -1,5 +1,5 @@
 # stringalg(String s)
-### --> Executes the moves given as String s
+### --> Executes the moves given as `s`
 
 ```java
 
@@ -17,7 +17,7 @@ System.out.println("Cube state == Solved ? --> " + cube1.isSolved());
 
 ***
 * reverseAlg(String s, boolean check)
-###  --> reverses all the moves done ( s represents the moves executed ) if `check` is true, returns reversed String otherwise
+###  --> reverses all the moves done ( s represents the moves executed ) if  `check`  is true, returns reversed String otherwise
 
 ```java
 String s = "R U R' U'" ; 
