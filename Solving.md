@@ -2,7 +2,11 @@
 
 # solve() 
 
-#### --> Solves and returns solution
+### --> Solves the cube and returns the solution. _( 2x2 not supported yet )_ 
+Returns a warning along with the solution as well on how to fix the issue if the cube 
+1. has been incorrectly entered, 
+2. has an edge flipped,
+3. has a corner flipped 
 ```java 
 Cubot cube = new Cubot();
 // "U2 F2 D2 U R' D2 B2 U L2 B' D' U2 F L F U' B' R' F' U F' U B L' D2 B R' B F2 R'" --> Offical WCA Scramble
