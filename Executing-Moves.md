@@ -12,7 +12,7 @@ System.out.println("Cube state == Solved ? --> " + cube1.isSolved());
 ```
 
 <p align="center">
-  <img width="250" src="https://user-images.githubusercontent.com/75845563/119398424-26dd9f80-bcf5-11eb-9f67-003c5815635b.png" alt="example">
+  <img width="350" src="https://user-images.githubusercontent.com/75845563/119398424-26dd9f80-bcf5-11eb-9f67-003c5815635b.png" alt="example">
 </p
 
 
