@@ -54,7 +54,7 @@ System.out.println("Re-scrambled ? = " + ((Cube3) cube.getCube()).solved((Cube3)
 
 ![Example](https://cdn.discordapp.com/attachments/850164310612377640/858709373131161628/unknown.png)
 
-# How it works 
+# 🧠 How it works 
 _**Cubot**_ is the top-most class in the hierarchy of the library, and it has-a Cubot3 and Cubot2
 
 The cube object is made in the _**Cube class**_ and the non-cubearray-changing methods also reside there. <br> 
