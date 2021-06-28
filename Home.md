@@ -2,8 +2,7 @@
 # 🔠 Contents  
 * [What is Cubot](#What-is-Cubot)  
 * [Why would I want it? ](#Why-would-I-want-it?)
-* [Installation](#Installation) 
-* [Usage](#Usage)
+* [How does it work?](#How-it-works)
 
 <a><img src="https://cdn.discordapp.com/attachments/812010624301269012/846043080104607744/output-onlinepngtools.png" align="left" height = "40" vspace="6"></a>
 
@@ -55,7 +54,7 @@ System.out.println("Re-scrambled ? = " + ((Cube3) cube.getCube()).solved((Cube3)
 
 ![Example](https://cdn.discordapp.com/attachments/850164310612377640/858709373131161628/unknown.png)
 
-# How does it work? 
+# How it works 
 _**Cubot**_ is the top-most class in the hierarchy of the library, and it has-a Cubot3 and Cubot2
 
 The cube object is made in the _**Cube class**_ and the non-cubearray-changing methods also reside there. <br> 
