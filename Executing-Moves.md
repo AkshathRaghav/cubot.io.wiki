@@ -15,7 +15,7 @@ System.out.println("Cube state == Solved ? --> " + cube1.isSolved());
 </p
 
 
-***
+---
 * reverseAlg(String s, boolean check)
 ###  --> reverses all the moves done ( s represents the moves executed ) if  `check`  is true, returns reversed String otherwise
 
