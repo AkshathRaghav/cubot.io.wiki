@@ -19,7 +19,7 @@ There are many Rubik's Cube-related graphic projects and solvers which implement
 * Use a cube in your own projects 
 * and so much more, with the help of the methods it provides 
 
-Now speed is relative, as we all know. But Cubot can scramble the Cube, print, solve the Cube, print, bring the cube back into the scrambled state and print again, in less than 1 second.
+Now speed is relative, as we all know. But Cubot can scramble the Cube, print, solve the Cube, print, bring the cube back into the scrambled state and print again, in less than a second on average.
 
 ```java
 long startTime = System.nanoTime();
