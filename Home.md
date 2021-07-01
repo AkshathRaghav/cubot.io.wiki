@@ -19,9 +19,11 @@ There are many Rubik's Cube-related graphic projects and solvers which implement
 * Use a cube in your own projects 
 * and so much more, with the help of the methods it provides 
 
-Now speed is relative, as we all know. But Cubot can scramble the Cube, print, solve the Cube, print, bring the cube back into the scrambled state and print again, in around 1.5 to 2 seconds.
+Now speed is relative, as we all know. But Cubot can scramble the Cube, print, solve the Cube, print, bring the cube back into the scrambled state and print again, in less than 1 second.
 
 ```java
+long startTime = System.nanoTime();
+
 Cubot cube = new Cubot();
 // "U2 F2 D2 U R' D2 B2 U L2 B' D' U2 F L F U' B' R' F' U F' U B L' D2 B R' B F2 R'" --> Offical WCA Scramble
 
@@ -50,10 +52,15 @@ System.out.println(cube);
 System.out.println("Re-scrambled ? = " + ((Cube3) cube.getCube()).solved((Cube3) cube2.getCube())) ;
 // checks if the rescrambled cube is the same as the first scramble
 
+long endTime = System.nanoTime();
+long time = (endTime - startTime) ;
+System.out.println("-----------------------------");
+System.out.println("Execution time in milliseconds: " + time / 1000000);
+
 ```
 
-![Example](https://cdn.discordapp.com/attachments/850164310612377640/858709373131161628/unknown.png)
-
+![Example](https://cdn.discordapp.com/attachments/850164310612377640/860192610832613387/unknown.png)
+![Example](https://cdn.discordapp.com/attachments/850164310612377640/860192636558901248/unknown.png)
 # 🧠 How it works 
 _**Cubot**_ is the top-most class in the hierarchy of the library, and it has-a Cubot3 and Cubot2
 
