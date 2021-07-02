@@ -2,7 +2,7 @@
 
 # solve() 
 
-### --> Solves the cube and returns the solution. _( 2x2 not supported yet )_ 
+### --> Solves the cube and returns the solution.
 Returns a warning along with the solution as well on how to fix the issue if the cube 
 1. has been incorrectly entered, 
 2. has an edge flipped,
