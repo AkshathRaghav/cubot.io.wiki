@@ -1,8 +1,8 @@
 
 # 🔠 Contents  
 * [What is Cubot](#What-is-Cubot)  
-* [Why would I want it? ](#Why-would-I-want-it?)
-* [How does it work?](#How-it-works)
+* [Why would I want it?](#Why-would-I-want-it?)
+* [How it works](#how-it-works)
 
 <a><img src="https://cdn.discordapp.com/attachments/812010624301269012/846043080104607744/output-onlinepngtools.png" align="left" height = "40" vspace="6"></a>
 
@@ -61,7 +61,7 @@ System.out.println("Execution time in milliseconds: " + time / 1000000);
 
 ![Example](https://cdn.discordapp.com/attachments/850164310612377640/860192610832613387/unknown.png)
 ![Example](https://cdn.discordapp.com/attachments/850164310612377640/860192636558901248/unknown.png)
-# 🧠 How it works 
+# 🧠 How it works
 _**Cubot**_ is the top-most class in the hierarchy of the library, and it has-a Cubot3 and Cubot2
 
 The cube object is made in the _**Cube class**_ and the non-cubearray-changing methods also reside there. <br> 
