@@ -2,7 +2,7 @@
 ### --> gives you a scramble of length `n` ( and executes it on the cube if `check` is true, just gives a scramble if `check` is false ) 
 
 ```java
-Cubot cube = new Cubot() ;
+Cubot cube = new Cubot(true) ;
 System.out.print(cube);
 String s = cube.getScramble(10, true);
 System.out.println("---------------------------------------");
