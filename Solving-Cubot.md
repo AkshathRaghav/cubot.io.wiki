@@ -8,7 +8,7 @@ Returns a warning along with the solution as well on how to fix the issue if the
 2. has an edge flipped,
 3. has a corner flipped 
 ```java 
-Cubot cube = new Cubot();
+Cubot cube = new Cubot(true);
 // "U2 F2 D2 U R' D2 B2 U L2 B' D' U2 F L F U' B' R' F' U F' U B L' D2 B R' B F2 R'" --> Offical WCA Scramble
 
 cube.stringalg("U2 F2 D2 U R' D2 B2 U L2 B' D' U2 F L F U' B' R' F' U F' U B L' D2 B R' B F2 R'") ;
@@ -20,7 +20,7 @@ System.out.println(cube.solve());
 
 ![Example](https://cdn.discordapp.com/attachments/850164310612377640/858714626282750002/unknown.png)
 
-#### This is running out of the screen itself. So when you are using the solve() method, make sure to format it however you want to. 
+#### The output is not formatted, and has no newline characters. Keep this in mind while using it. 
 
 ***
 
@@ -28,7 +28,7 @@ System.out.println(cube.solve());
 #### --> tells you if its solved 
 
 ```java
-Cubot cube = new Cubot();
+Cubot cube = new Cubot(true);
 // "U2 F2 D2 U R' D2 B2 U L2 B' D' U2 F L F U' B' R' F' U F' U B L' D2 B R' B F2 R'" --> Offical WCA Scramble
 
 cube.stringalg("U2 F2 D2 U R' D2 B2 U L2 B' D' U2 F L F U' B' R' F' U F' U B L' D2 B R' B F2 R'") ;
