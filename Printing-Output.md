@@ -2,6 +2,8 @@
 ### --> Prints out the cube so that its easy to understand
 
 ```java
+Cubot cube3x3 = new Cubot(true) ; 
+Cubot cube2x2 = new Cubot(false) ; 
 System.out.println(cube3x3) ; 
 System.out.println(cube2x2) ; 
 ```
@@ -18,6 +20,8 @@ System.out.println(cube2x2) ;
 ### --> Prints out the cube with indexes and colors on each face of the cube pieces  ( along with [indexes](https://eli.thegreenplace.net/images/2015/row-major-3D.png) ) 
  
 ```java
+Cubot cube3x3 = new Cubot(true) ; 
+Cubot cube2x2 = new Cubot(false) ; 
 System.out.println(cube3x3.indexedString()) ; 
 System.out.println(cube2x2.indexedString()) ; 
 ```
