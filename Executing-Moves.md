@@ -1,4 +1,4 @@
-# stringalg(String s)
+# stringAlg(String s)
 ### --> Executes the moves given as `s`. 
 _Make sure that the input is separated by spaces, otherwise, Cubot will not execute the moves._
 
@@ -25,10 +25,10 @@ _Make sure that the input is separated by spaces, otherwise, Cubot will not exec
 Cubot cube = new Cubot(true);
 
 String s = "R U R' U'" ;
-System.out.println("Moves : " + cube.reversealg(s, false)) ; // just reverses it
+System.out.println("Moves : " + cube.reverseAlg(s, false)) ; // just reverses it
 System.out.println("Cube State : " + cube.isSolved());
 System.out.println();
-System.out.println("Moves : " +cube.reversealg(s, true)) ; // just reverses it
+System.out.println("Moves : " +cube.reverseAlg(s, true)) ; // just reverses it
 System.out.println("Cube State : " + cube.isSolved());
 ```
 <p align="center">
