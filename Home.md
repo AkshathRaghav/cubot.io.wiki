@@ -1,3 +1,6 @@
+<p align="center">
+  <img width="1500" src="https://cdn.discordapp.com/attachments/797420478574362634/855449686982787082/cubot.io.png" alt="cubot">
+</p>
 
 # 🔠 Contents  
 * [What is Cubot](#What-is-Cubot)  
