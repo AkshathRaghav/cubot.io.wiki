@@ -27,7 +27,7 @@ long startTime = System.nanoTime();
 Cubot cube = new Cubot();
 // "U2 F2 D2 U R' D2 B2 U L2 B' D' U2 F L F U' B' R' F' U F' U B L' D2 B R' B F2 R'" --> Offical WCA Scramble
 
-cube.stringalg("U2 F2 D2 U R' D2 B2 U L2 B' D' U2 F L F U' B' R' F' U F' U B L' D2 B R' B F2 R'") ;
+cube.stringAlg("U2 F2 D2 U R' D2 B2 U L2 B' D' U2 F L F U' B' R' F' U F' U B L' D2 B R' B F2 R'") ;
 // scrambles
 
 
@@ -43,7 +43,7 @@ System.out.println(cube);
 
 System.out.println();
 
-cube.reversealg(s, true) ;
+cube.reverseAlg(s, true) ;
 // rescrambles with the solve again
 
 System.out.println(cube);
